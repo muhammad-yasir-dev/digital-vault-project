@@ -1,8 +1,9 @@
 const express = require('express');
 const { query } = require('../db/connection');
 const { verifyToken } = require('./auth');
-const { splitSecret, reconstructSecret } = require('../services/cryptoClient');
-const { sendShareEmail } = require('../emailservice');
+// ✅ Fix: Capital 'C' ko small 'c' kar diya aur ek hi line mein destructure kar liya
+const { splitSecret, reconstructSecret } = require('../services/cryptoclient');
+const { sendShareEmail } = require('../services/emailservice'); 
 
 const router = express.Router();
 
